@@ -611,7 +611,7 @@ function advance(v, budget) {
 }
 
 // ---------- driver ----------
-const TOTAL_BUDGET = 12000000; // nodes across the set; sized to stay well under the 60 s wall on a slower sandbox CPU
+const TOTAL_BUDGET = 10000000; // nodes across the set; sized to stay well under the 60 s wall on a slower sandbox CPU
 function solveSet(cubes) {
   const states = cubes.map((cube) => {
     if (!cube || isSolved(cube)) return null;
